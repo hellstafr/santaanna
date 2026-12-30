@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<!-- saved from url=(0032)https://santawish.ru/upload.html -->
+<html lang="ru"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#7f1323">
+  <meta name="description" content="Напишите новогоднее желание и передайте послание Тайному Санте 2027.">
+  <title>Послание Санте — Тайный Санта 2027</title>
+  <link rel="icon" href="https://santawish.ru/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./Послание Санте — Тайный Санта 2027_files/styles.css">
+  <script src="./Послание Санте — Тайный Санта 2027_files/app.js.Без названия" defer=""></script>
+</head>
+<body class="inner-page" data-page="upload">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="https://santawish.ru/index.html" aria-label="Тайный Санта 2027 — на главную">
+        <span class="brand-mark">ТС</span>
+        <span class="brand-name">Тайный Санта<small>НОВЫЙ ГОД · 2027</small></span>
+      </a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a class="nav-link" href="https://santawish.ru/upload.html" aria-current="page">Участвовать</a>
+        <a class="nav-link nav-cta" href="https://santawish.ru/cabinet.html">Кабинет</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-main upload-layout">
+    <section id="wishState">
+      <div class="page-heading">
+        <h1>Напиши своё желание</h1>
+        <p>Маленькие эльфы уже на месте. Помоги им передать твоё новогоднее послание Санте.</p>
+      </div>
+
+      <form class="panel wish-form" id="wishForm" novalidate="">
+        <div class="field-group">
+          <label for="cityInput">В каком городе ты живёшь?</label>
+          <input id="cityInput" name="city" type="text" autocomplete="address-level2" maxlength="60" placeholder="Например, Казань" required="" aria-describedby="cityHint cityError">
+          <p class="field-hint" id="cityHint">Только город — этого достаточно для маленьких эльфов, чтобы передать послание Санте.</p>
+          <p class="field-error" id="cityError" role="alert"></p>
+        </div>
+
+        <div class="field-group">
+          <div class="field-label-row">
+            <label for="sourceInput">Откуда ты узнал о нас?</label>
+            <span class="optional-label">Необязательно</span>
+          </div>
+          <input id="sourceInput" name="source" type="text" maxlength="100" placeholder="От друзей, из соцсетей…">
+        </div>
+
+        <div class="field-group">
+          <label for="dreamInput">О чём ты мечтаешь?</label>
+          <textarea id="dreamInput" name="dream" rows="4" maxlength="300" placeholder="Здесь может быть любое желание…" required="" aria-describedby="dreamHint dreamError"></textarea>
+          <div class="field-label-row field-hint" id="dreamHint">
+            <span>Можно серьёзное, смешное или совсем волшебное.</span>
+            <span id="dreamCounter">6 / 300</span>
+          </div>
+          <p class="field-error" id="dreamError" role="alert"></p>
+        </div>
+
+        <div class="privacy-note">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 4 6v5c0 5 3.4 8.4 8 10 4.6-1.6 8-5 8-10V6l-8-3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path><path d="m8.5 12 2.2 2.2 4.8-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          <p>Сайт не собирает и никуда не отправляет данные. Послание сохраняется только в этом браузере, чтобы ты мог увидеть его в кабинете.</p>
+        </div>
+
+        <p class="form-message" id="wishFormMessage" role="alert"></p>
+        <button class="button wish-submit" type="submit">
+          Передать послание Санте
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </button>
+      </form>
+    </section>
+
+    <section class="panel wish-success" id="wishSuccess" aria-labelledby="success-title" hidden="">
+      <div class="success-copy">
+        <div class="eyebrow">Послание у эльфов</div>
+        <h2 id="success-title">Отлично! Мечта уже ближе</h2>
+        <p>Ты уже на полпути к ней. Самый шустрый эльф подхватил послание и бежит к Санте — а тебя ждёт новогодний подарок.</p>
+        <div class="success-actions">
+          <a class="button button-sun" href="https://santawish.ru/cabinet.html">
+            Забрать подарок
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          </a>
+          <button class="text-link" id="editWish" type="button">Изменить послание</button>
+        </div>
+      </div>
+
+      <div class="elf-scene" aria-label="Смешной эльф бежит с мешком подарков" role="img">
+        <svg viewBox="0 0 360 290" fill="none" aria-hidden="true">
+          <path class="elf-path" d="M30 254h300" stroke="var(--p-forest)" stroke-width="4" stroke-linecap="round" stroke-dasharray="4 15"></path>
+          <g class="elf-walk" stroke="var(--p-forest)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+            <!-- Мешок с подарками -->
+            <g class="elf-sack">
+              <path d="M209 79c46-26 102 5 108 65 7 69-19 91-68 79-43-11-59-49-44-96 5-17 2-33 4-48Z" fill="var(--p-sun)"></path>
+              <path d="M211 77c18 11 32 11 48-1M224 61l-8 22M247 60l9 23" stroke="var(--p-orange)"></path>
+              <rect x="272" y="90" width="31" height="35" rx="3" fill="var(--p-orange)" transform="rotate(13 272 90)"></rect>
+              <path d="M287 93v33M276 106h30" stroke="var(--p-paper)" stroke-width="4"></path>
+            </g>
+            <!-- Задняя нога -->
+            <g class="elf-leg-back">
+              <path d="M145 204c-3 23-15 34-31 45" stroke="var(--p-paper)" stroke-width="17"></path>
+              <path d="M145 204c-3 23-15 34-31 45" stroke="var(--p-orange)" stroke-width="17" stroke-dasharray="8 9"></path>
+              <path d="M117 237c-15 1-27 10-24 20 4 11 32 8 44-3 7-7 0-17-20-17Z" fill="var(--p-forest)"></path>
+            </g>
+            <!-- Передняя нога -->
+            <g class="elf-leg-front">
+              <path d="M174 205c8 20 22 28 39 35" stroke="var(--p-paper)" stroke-width="17"></path>
+              <path d="M174 205c8 20 22 28 39 35" stroke="var(--p-orange)" stroke-width="17" stroke-dasharray="8 9"></path>
+              <path d="M207 229c15-4 31 1 31 12 0 12-26 19-41 11-9-5-6-18 10-23Z" fill="var(--p-forest)"></path>
+            </g>
+            <!-- Тело -->
+            <path d="M117 125c-14 24-18 58-9 86 24 16 70 17 96-1 3-35-6-65-25-86-19-13-47-12-62 1Z" fill="var(--p-emerald)"></path>
+            <path d="M110 196c27 12 66 13 92 0" stroke="var(--p-sun)" stroke-width="10"></path>
+            <rect x="145" y="188" width="28" height="25" rx="4" fill="var(--p-sun)"></rect>
+            <!-- Рука с ремнём мешка -->
+            <g class="elf-arm">
+              <path d="M177 137c24-4 35-25 43-48" stroke="var(--p-emerald)" stroke-width="25"></path>
+              <path d="M218 95c-2-14 5-24 15-21 11 4 12 21 2 29-8 6-15 1-17-8Z" fill="oklch(0.85 0.07 55)"></path>
+              <path d="M226 83c14 28 20 60 19 95" stroke="var(--p-orange)" stroke-width="6"></path>
+            </g>
+            <!-- Голова -->
+            <path d="M108 67c-19-8-35-5-43 7 14 14 30 20 48 15M181 69c19-10 35-8 45 4-12 16-28 23-46 20" fill="oklch(0.85 0.07 55)"></path>
+            <path d="M105 49c-15 25-12 65 10 83 19 16 51 13 67-6 18-21 18-60 0-80-23-18-60-16-77 3Z" fill="oklch(0.85 0.07 55)"></path>
+            <!-- Колпак -->
+            <path d="M99 60c2-39 26-59 57-55 29 3 44 25 54 45-31-10-55 1-65 23-18-10-31-13-46-13Z" fill="var(--p-orange)"></path>
+            <path d="M98 54c26-13 67-9 91 6 10 7 6 24-6 26-29 4-55-2-82-10-12-4-13-17-3-22Z" fill="var(--p-paper)"></path>
+            <circle cx="211" cy="46" r="15" fill="var(--p-sun)"></circle>
+            <!-- Смешное лицо -->
+            <ellipse cx="127" cy="92" rx="5" ry="8" fill="var(--p-forest)" stroke="none"></ellipse>
+            <ellipse cx="163" cy="91" rx="7" ry="10" fill="var(--p-forest)" stroke="none"></ellipse>
+            <path d="M140 96c-6 7-9 14-2 17 7 3 15 0 17-5" fill="oklch(0.76 0.11 45)"></path>
+            <path d="M126 119c13 11 29 10 41-2" stroke-width="4"></path>
+            <path d="M137 124c8 5 15 4 20-1" stroke="var(--p-orange)" stroke-width="5"></path>
+            <path d="M112 80c8-5 16-6 23-2M153 75c8-3 16-1 21 4" stroke-width="4"></path>
+          </g>
+          <g fill="var(--p-orange)">
+            <circle class="snow-dot" cx="52" cy="109" r="5"></circle>
+            <circle class="snow-dot" cx="320" cy="72" r="6"></circle>
+          </g>
+        </svg>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-title">Тайный Санта · 2027</span>
+      <a class="text-link" href="https://santawish.ru/index.html">Вернуться на главную</a>
+    </div>
+  </footer>
+
+
+</body></html>
